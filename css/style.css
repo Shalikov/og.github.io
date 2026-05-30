@@ -1,0 +1,284 @@
+
+.OnePage{
+    width: 1920px;
+    height: 1080px;
+    background: url('https://bogatyr.club/uploads/posts/2024-03/1710235183_bogatyr-club-rh99-p-strashnie-gori-77.jpg');
+
+}
+.header{
+    display: flex;
+    height: 250px;
+    padding-top: 50px;
+    justify-content: space-around;
+    position: relative;
+}
+.menu{
+    display: flex;
+    width: 800px;
+    justify-content: space-around;
+    font-size: 12pt;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    color: white;
+    
+}
+.psg{
+    display: flex;
+    margin-top: 200px;
+    
+}
+.task{
+    font-size: 140px;
+    color: gray;
+    margin-left: 100px
+}
+.task1{
+    font-size: 140px;
+    color: gray;
+    margin-left: 500px;
+}
+.main-text{
+    background-color: white;
+    height: 300px;
+    display: flex;
+}
+.sigma{
+    text-align: center;
+    margin-left: 400px;
+    margin-right: 50px;
+}
+.chad{
+    text-align: center;
+    margin-right: 50px;
+}
+.miyagi{
+    text-align: center;
+    margin-right: 50px;
+}
+.rr{
+    text-align: center;
+    margin-right: 50px;
+}
+.main{
+    text-align: center;
+    background-color: rgb(255, 255, 232);
+}
+.pad{
+    padding: 25pt;
+}
+.img{
+    display: flex;
+}
+a:hover{
+    color: beige;
+}
+.lego{
+    background-color: black;
+}
+.blockchen{
+    text-align: center;
+}
+.buttons{
+    display: flex;
+    margin-left: 750px;
+}
+button:hover{
+    color: brown;
+}
+.block1{
+    background-color: beige;
+    border: 1px solid white;
+    width: 20%;
+    text-align: left;
+}
+.block2{
+    background-color: black;
+    border: 1px solid white;
+    width: 20%;
+    text-align: left;
+}
+.block3{
+    background-color: white;
+    border: 1px solid white;
+    width: 20%;
+    text-align: left;
+}
+.chen{
+    display: flex;
+    margin-left: 500px;
+}
+.block4{
+    background-color: beige;
+    border: 1px solid white;
+    width: 20%;
+    text-align: left; 
+}
+.block5{
+    background-color: white;
+    border: 1px solid white;
+    width: 20%;
+    text-align: left;
+}
+.block6{
+    background-color: white;
+    border: 1px solid white;
+    width: 20%;
+    text-align: left;
+}
+.chen2{
+    display: flex;
+    margin-left: 500px;
+}
+.plak{
+    height: 1080px;
+    background-image: url('https://images.wallpaperscraft.ru/image/single/stol_noutbuk_bloknot_220034_2560x1600.jpg');
+    width: 1920px;
+    text-align: center;
+    color: white;
+
+}
+.frag{
+    font-family: sans-serif;
+    color: beige;
+    margin-top: 20px;
+}
+.herobrine{
+    margin-top: 300px;
+    font-size: 16pt;
+}
+.metro{
+    background-color: white;
+    width: 1920px;
+    height: 600px;
+    display: flex;
+}
+.b1{
+    margin-left:  500px;
+    margin-top: 100px;
+}
+.f1,.f2,.f3,.f4{
+    display: flex;
+}
+.ttx{
+    color: gray;
+}
+.dagg{
+    display: flex;
+    background-color: rgb(63, 1, 1);
+    width: 1920px;
+    height: 300px;
+}
+.p1{
+    text-align: center;
+    margin-left: 300px;
+    margin-top: 30px;
+}
+.p2{
+    text-align: center;
+    margin-left: 300px;
+    margin-top: 30px;
+}
+.p2{
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.p2{
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.p3{
+    text-align: center;
+    margin-left: 200px;
+    margin-top: 30px;
+}
+
+.p4{
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.p5{
+    text-align: center;
+    margin-left: 200px;
+    margin-top: 30px;
+}
+.rotang{
+    background-color: white;
+    width: 1920px;
+    height: 900px;
+}
+.pis{
+    text-align: center;
+    margin-top: 100px;
+    font-size: 16pt;
+}
+.bl11{
+    display: flex;
+    margin-top: 100px;
+}
+.d11{
+    border: 1px solid white;
+    margin-left: 300px;
+}
+.d12{
+    background-color: rgb(44, 7, 7);
+    margin-left: 100px;
+}
+.d13{
+    border: 1px solid white;
+    margin-left: 100px;
+}
+.ccc{
+    display: flex;
+    background: url('https://sun9-23.userapi.com/impg/av3GfZXWY59NVzutZMB05mgWzCneILBGU5WOyA/E68I3kU93Kw.jpg?size=1280x800&quality=96&sign=1b2c32262286b231973df1ca3ab5b751&c_uniq_tag=5eq7cXcNdln50ebD78COGw4QCoCP51RPrCHjetoXLoc&type=album');
+    width: 1920px;
+    height: 300px;
+}
+.g1,.g2,.g3,.g4{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.sambo {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.897);
+    height: 600px;
+    width: 1920px;
+}
+.derzko{
+    margin-left: 100px;
+    font-size: 16pt;
+    margin-top: 100px;
+}
+.textone{
+    margin-left: 50px;
+    font-size: 16pt;
+    margin-top: 100px;
+}
+.texttwo{
+    margin-left: 20px;
+    font-size: 16pt;
+    margin-top: 100px;
+}
+.textthree{
+    margin-left: 20px;
+    font-size: 16pt;
+    margin-top: 100px; 
+}
+.sport,.sport1{
+    display: flex;
+
+}
+.footertwo{
+    display: flex;
+    background-color: black;
+    width: 1920px;
+}
+.textfive{
+    margin-left: 900px;
+}
+.textfour{
+    margin-left: 10px;
+}
+
